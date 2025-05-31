@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176322652955",
+    "project_id": "fanshine-2dfd2",
+    "storage_bucket": "fanshine-2dfd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176322652955:android:ae61b3e0f13ef3007c81be",
+        "android_client_info": {
+          "package_name": "com.links.fanshinetest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBegCx9EWV7VvZs_UWgSh9x96Q7NF5CKMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
