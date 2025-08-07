@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 
 ThemeData dark = ThemeData(
   fontFamily: AppConstants.fontFamily,
-  primaryColor: const Color(0xFFfab52a),
+  primaryColor: const Color(0xFFb52c7a),
   secondaryHeaderColor: const Color(0xFFefe6fc),
   brightness: Brightness.dark,
   cardColor: const Color(0xFF29292D),
@@ -13,7 +13,7 @@ ThemeData dark = ThemeData(
   popupMenuTheme: const PopupMenuThemeData(color: Color(0xFF29292D), surfaceTintColor: Color(0xFF29292D)),
   dialogTheme: const DialogTheme(surfaceTintColor: Colors.white10),
   colorScheme:  const ColorScheme.dark(
-    primary: Color(0xFFfab52a),
+    primary: Color(0xFFb52c7a),
     error: Colors.redAccent,
   ),
 

@@ -185,7 +185,7 @@
   "on_boarding_text_1": "Fanshine is your doorway with 1000 plus product where shopping is easy and fun.",
   "on_boarding_text_2": "Easy and Secure payment of your purchase with popular payment gateway.",
   "on_boarding_text_3": "Get your order at the door, fast shipping and 7-days return policy.",
-  "welcome_to_efood": "Welcome to Fanshine, Please Login or Signup to continue.",
+  "welcome_to_efood": "Welcome to Skaff Biomedical, Please Login or Signup to continue.",
   "no_category_available": "No category available",
   "no_offer_product_available": "No offer product available",
   "no_banner_available": "No banner available",
@@ -501,5 +501,5 @@
   "no_delivery_man_assigned": "No delivery man assigned to this order",
   "reword_id": "Reward ID",
   "from_user": "From User",
-  "shopping_now": "Shopping Now"
+  "shop_now": "Shop Now"
 }
